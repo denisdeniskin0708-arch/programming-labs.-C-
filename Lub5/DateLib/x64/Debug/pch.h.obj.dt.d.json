@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\проэкты visual studio\\lub5\\datelib\\pch.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\проэкты visual studio\\lub5\\datelib\\framework.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
